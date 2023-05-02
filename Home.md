@@ -2,8 +2,9 @@ Welcome to the python_projects wiki!
 # python_projects
 #Fun projects and game build using Python
 #joy of learning Python
-Python is a versatile and powerful programming language, and it can be used to build a wide range of exciting projects and games. 
-Here are some of the reasons why learning to build projects and games with Python is a great opportunity for anyone interested in programming:
+
+ `**Python is a versatile and powerful programming language, and it can be used to build a wide range of exciting projects and games**`. 
+# Here are some of the reasons why learning to build projects and games with Python is a great opportunity for anyone interested in programming:
 
 Python is easy to learn: Python has a simple syntax that is easy to understand, making it a great language for beginners.
 
@@ -21,8 +22,8 @@ the availability of powerful libraries like Pandas, NumPy, and SciPy.
 
 Python has a large community: Python has a thriving community of developers and enthusiasts,
 which means that there are plenty of resources available online to help you learn and troubleshoot any issues you may encounter.
-
-When it comes to building projects and games with Python, there are a number of technologies that I have  use, including:
+****
+## **When it comes to building projects and games with Python, there are a number of technologies that I have used including**:
 
 Tkinter: Tkinter is a built-in Python module that allows you to create GUI applications easily. It provides a set of widgets that you can use to build your interface.
 
